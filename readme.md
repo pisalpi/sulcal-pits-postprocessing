@@ -79,9 +79,8 @@ You need to change the FS (`fsdir`) and BV (`bvdir`) directories in the script, 
 17. Apply the selection of areals to include to the DPF file: Capitalize the names of the variables in the maximum DPF file for the areals selected according to percentage: Script `Select_maxDPF.m`
 When prompted, you need to provide as input the frequency file whose variables already have their names capitalized (the one created in *step 16*) and the maximum DPF file created in *step 15*
 
-
-
 You can now proceed with any statistical analyses you consider appropriate using the measurements obtained. To meet the selection criteria based on incidence percentage, use only the variables whose names (in both the frequency file and the DPF file) have been changed to uppercase.
+
 ---
 
 Pilar Salgado-Pineda  
